@@ -17,10 +17,9 @@ const WIDEST = Math.max(...POTS.map((pot) => pot.width));
 // rest shrink by the same factor
 const WIDEST_VW = 80;
 
-// css width of a pot, shared so callers can position around it. `scale`
-// enlarges one pot on its own page without changing the shared proportions
-export const potWidth = (pot, scale = 1) =>
-  `min(${pot.width * SCALE * scale}px, ${(
+// css width of a pot, keeping every pot at the same scale as the others
+const potWidth = (pot) =>
+  `min(${pot.width * SCALE}px, ${(
     (pot.width / WIDEST) *
     WIDEST_VW
   ).toFixed(2)}vw)`;

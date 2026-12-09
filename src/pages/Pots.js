@@ -17,7 +17,7 @@ const LABELS = {
 
 function Pots() {
   return (
-    <div className="min-h-screen w-screen bg-bg-white px-xs lg:px-md py-lg overflow-hidden font-kosugi text-xs text-text-subtle">
+    <div className="min-h-screen w-screen bg-bg-white px-xs lg:px-md py-lg overflow-hidden font-mono text-xs text-text-subtle">
       <div className="grid max-w-[1200px] grid-cols-1 min-[480px]:grid-cols-2 sm:grid-cols-4">
         {POTS.map((pot) => {
           const label = LABELS[pot.id];

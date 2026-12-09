@@ -22,16 +22,16 @@ function CaseStudyCard({ project }) {
       }
       className="group flex flex-col gap-xs lg:flex-row lg:items-center lg:gap-md"
     >
-      <div className="overflow-hidden rounded-sm aspect-[2757/1523] lg:w-1/3 lg:shrink-0">
+      <div className="overflow-hidden aspect-[2757/1523] lg:w-1/3 lg:shrink-0">
         <img
           src={`https://images.claireguo.com/${project.project}-cover.png`}
           alt={project.alt}
           loading="lazy"
-          className="w-full h-full object-cover duration-500 group-hover:scale-[1.015]"
+          className="w-full h-full object-cover"
         />
       </div>
       <div className="flex flex-col gap-3xs lg:flex-1 lg:max-w-[440px]">
-        <p className="group-hover:text-pink-light transition-colors">
+        <p className="group-hover:text-pink-light font-sans font-semibold text-sm">
           {project.title}
         </p>
         <p className="font-sans text-text-subtle text-sm">

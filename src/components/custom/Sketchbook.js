@@ -109,7 +109,7 @@ function Sketchbook() {
         type="button"
         aria-label="open sketchbook fullscreen"
         ref={thumbRef}
-        className={`relative block w-[480px] max-w-full aspect-[960/739] cursor-pointer ${
+        className={`relative block w-[300px] max-w-full aspect-[960/739] cursor-pointer md:ml-20 ${
           open ? "invisible" : ""
         }`}
         onMouseEnter={() => setPaused(true)}

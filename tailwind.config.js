@@ -6,7 +6,6 @@ module.exports = {
       fontFamily: {
         mono: ["Kosugi Maru"],
         sans: ["Inter"],
-        kosugi: ["Kosugi Maru"],
       },
       colors: {
         "bg-white": "#FFFFFF",
@@ -45,6 +44,7 @@ module.exports = {
       fontSize: {
         xs: "0.75rem",
         sm: "1rem",
+        base: "1.25rem",
         md: "1.5rem",
         lg: "2.5rem",
         xl: "4rem",
