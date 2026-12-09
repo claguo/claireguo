@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { useProjectContext } from "../../context/ProjectContext";
 import posthog from "../../posthog";
 
-// dark-landing take on ProjectCard: same data, links and analytics,
-// restyled for the #0B0A0F background
+// landing-page take on ProjectCard: same data, links and analytics,
+// restyled as a list
 function CaseStudyCard({ project }) {
   const to = project.protected ? "/login" : project.route;
   const state = project.protected ? { from: project.route } : null;
@@ -34,10 +34,10 @@ function CaseStudyCard({ project }) {
         <p className="group-hover:text-pink-light transition-colors">
           {project.title}
         </p>
-        <p className="font-sans text-[#8f8f8f] text-sm">
+        <p className="font-sans text-text-subtle text-sm">
           {project.description}
         </p>
-        <p className="text-[#8f8f8f] text-sm">
+        <p className="text-text-subtle text-sm">
           {project.tags.map((tag) => tag.toLowerCase()).join(" · ")}
         </p>
       </div>

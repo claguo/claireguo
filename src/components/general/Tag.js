@@ -8,7 +8,7 @@ function Tag({ text, theme }) {
     blooms: "bg-bg-blooms text-text-blooms border-border-blooms",
     stardrift: "bg-bg-stardrift text-text-stardrift border-border-stardrift",
   };
-  const themeColors = colors[theme] || "border-[#C0C0D8] text-[#63637A]";
+  const themeColors = colors[theme] || "border-border-default text-text-subtle";
 
   return (
     <div

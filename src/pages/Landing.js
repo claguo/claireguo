@@ -84,7 +84,7 @@ function ContactLink({ text, href, onClick }) {
     <a
       href={href}
       onClick={handleClick}
-      className="text-white hover:text-pink-light transition-colors cursor-pointer"
+      className="hover:text-pink-light transition-colors cursor-pointer"
       target={href?.startsWith("http") ? "_blank" : undefined}
       rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}
     >
@@ -108,7 +108,7 @@ const HORSE_WIDTH = potWidth(HORSE, 1.25);
 
 function Landing() {
   return (
-    <div className="min-h-screen bg-[#0B0A0F] text-white text-md font-kosugi px-xs lg:px-md">
+    <div className="min-h-screen bg-bg-white text-text-default text-md font-kosugi px-xs lg:px-md">
       <div className="max-w-[1080px] mx-auto">
       {/* a little shorter than the viewport so the top of the sketchbook peeks above the fold */}
       <div className="relative min-h-[calc(100svh-64px)] py-lg flex flex-col justify-center">
@@ -128,7 +128,7 @@ function Landing() {
           {" "}★
         </p>
 
-        <p className="text-[#8f8f8f] mb-lg">
+        <p className="text-text-subtle mb-lg">
           and{" "}
           {activities.map((activity, index) => (
             <span key={activity.text}>
@@ -152,7 +152,7 @@ function Landing() {
         </div>
 
         {/* sits in the section's bottom padding, just above the fold */}
-        <p className="absolute bottom-xs left-0 text-[#8f8f8f]">
+        <p className="absolute bottom-xs left-0 text-text-subtle">
           case studies &darr;
         </p>
       </div>
@@ -162,7 +162,7 @@ function Landing() {
       </div>
 
       <div className="pb-4xl">
-        <p className="mb-md text-[#8f8f8f]">things i made &darr;</p>
+        <p className="mb-md text-text-subtle">things i made &darr;</p>
         <Sketchbook />
         {/* starlink checker, off for now. 480px to the right, or flush with the
             right edge when that doesn't fit

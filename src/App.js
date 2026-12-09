@@ -4,7 +4,6 @@ import {
   Route,
   useLocation,
 } from "react-router-dom";
-import { useEffect } from "react";
 import "./App.css";
 import Navbar from "./components/general/Navbar";
 import Home from "./pages/Home";
@@ -28,35 +27,17 @@ import ScrollToTop from "./components/general/ScrollToTop";
 import Login from "./pages/Login";
 import ProtectedRoute from "./components/general/ProtectedRoute";
 
-// full-bleed dark pages without the portfolio navbar and footer
-const DARK_PAGES = ["/", "/pots", "/pots/"];
-
-function BackgroundColor({ children }) {
-  const location = useLocation();
-
-  // Apply different classes or styles based on the route
-  useEffect(() => {
-    if (DARK_PAGES.includes(location.pathname)) {
-      document.body.className = "bg-[#0B0A0F]";
-    } else if (location.pathname === "/2026" || location.pathname === "/2026/") {
-      document.body.className = "bg-bg-gray";
-    } else {
-      document.body.className = "bg-bg-white";
-    }
-  }, [location.pathname]);
-
-  return children;
-}
+// full-bleed pages without the portfolio navbar and footer
+const BARE_PAGES = ["/", "/pots", "/pots/"];
 
 function AppContent() {
   const location = useLocation();
-  const isLandingPage = DARK_PAGES.includes(location.pathname);
+  const isBarePage = BARE_PAGES.includes(location.pathname);
 
   return (
     <>
       <ScrollToTop />
-      <BackgroundColor />
-      {!isLandingPage && <Navbar />}
+      {!isBarePage && <Navbar />}
       <Routes>
         <Route path="/" exact element={<Landing />} />
         <Route path="/pots" element={<Pots />} />
@@ -90,7 +71,7 @@ function AppContent() {
         <Route path="/archive/pair" element={<ArchiveProject />} />
         <Route path="/login" element={<Login />} />
       </Routes>
-      {!isLandingPage && <Footer />}
+      {!isBarePage && <Footer />}
     </>
   );
 }

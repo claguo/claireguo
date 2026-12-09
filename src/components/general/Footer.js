@@ -13,7 +13,7 @@ function Footer() {
   );
 
   const colors = ["text-blue", "italic text-green", "text-pink"];
-  const [color, setColor] = useState("#000");
+  const [color, setColor] = useState("text-text-default");
 
   const handleClick = () => {
     const random = colors[Math.floor(Math.random() * colors.length)];

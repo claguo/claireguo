@@ -26,7 +26,7 @@ function ArrowButton({ label, onClick, children }) {
       type="button"
       aria-label={label}
       onClick={onClick}
-      className="flex h-10 w-10 items-center justify-center text-white hover:text-pink-light transition-colors"
+      className="flex h-10 w-10 items-center justify-center text-text-default hover:text-pink-light transition-colors"
     >
       {children}
     </button>
@@ -137,7 +137,7 @@ function Sketchbook() {
           className="fixed inset-0 z-50 flex flex-col cursor-zoom-out"
           onClick={() => setOpen(false)}
         >
-          <div ref={backdropRef} className="absolute inset-0 bg-[#0B0A0F]" />
+          <div ref={backdropRef} className="absolute inset-0 bg-bg-white" />
           <div
             ref={stageRef}
             className="relative min-h-0 flex-1 origin-top-left"
@@ -157,7 +157,7 @@ function Sketchbook() {
           </div>
           <div
             ref={barRef}
-            className="relative grid shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-4 px-xs pb-4 text-sm text-[#8f8f8f] cursor-default"
+            className="relative grid shrink-0 grid-cols-[1fr_auto_1fr] items-center gap-4 px-xs pb-4 text-sm text-text-subtle cursor-default"
             onClick={(e) => e.stopPropagation()}
           >
             <span>midori A6, 2026</span>

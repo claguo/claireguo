@@ -18,9 +18,9 @@ function ArchivePage() {
       <h1 className="text-md font-mono tracking-normal lg:text-lg pb-xl">
         Archive
       </h1>
-      <ul className="flex flex-col border-t border-[#C0C0D8]">
+      <ul className="flex flex-col border-t border-border-default">
         {projects.map((project) => (
-          <li key={project.path} className="border-b border-[#C0C0D8]">
+          <li key={project.path} className="border-b border-border-default">
             <Link
               to={project.route}
               className="group flex flex-col lg:flex-row gap-3xs lg:gap-xl py-sm hover:text-pink"
